@@ -1,5 +1,5 @@
 # Task 01: Structured Prompt System for Local Businesses
-**Domain:** Educational Coaching Institute (Zenith Academy, Vizag)
+**Domain:** Educational Coaching Institute (Nova Learning Center)
 
 ## 🎯 Objective
 To design a repeatable prompt framework that generates professional, ready-to-publish website copy for local businesses.
