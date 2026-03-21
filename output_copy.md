@@ -1,8 +1,8 @@
-# Website Copy: Zenith Academy, Visakhapatnam
+# Website Copy: Nova Learning Center
 
 ## [Hero Section]
 **Headline:** Don't Just Study for the Exam. Master the Rank.
-**Sub-headline:** Vizag’s premier coaching for IIT-JEE & NEET. We combine rigorous discipline with personalized mentorship to turn your aspirations into an IIT/AIIMS reality.
+**Sub-headline:** Premier coaching for IIT-JEE & NEET. We combine rigorous discipline with personalized mentorship to turn your aspirations into an IIT/AIIMS reality.
 **CTA:** [Book Your Free Strategy Session Today]
 
 ## [Our Services]
